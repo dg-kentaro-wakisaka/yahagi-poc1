@@ -1,0 +1,14 @@
+[project]
+name = "yahagi-poc1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "bp-utils",
+    "bp-vqa-infer",
+]
+
+[tool.uv.sources]
+bp-vqa-infer = { git = "ssh://git@github.com/dtgrid/bp-vqa-infer.git" }
+bp-utils = { git = "ssh://git@github.com/dtgrid/bp-utils.git" }
